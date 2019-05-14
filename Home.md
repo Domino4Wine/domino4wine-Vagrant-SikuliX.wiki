@@ -4,6 +4,4 @@ This wiki contains additional development information and links to projects and 
 
 * Look at some of the [[Sites|sites]] and [[Branches]] using the domino4wine project source.
 
-* Browse information and articles on [[Better Web Development|library]].
-
 * Read the [[history|history]] about how domino4wine project came to exist.
